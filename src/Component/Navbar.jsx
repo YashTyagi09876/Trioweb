@@ -4,13 +4,13 @@ const Navbar = () => {
     const [menuOpen, setMenuOpen] = useState(false);
 
     return (
-        <nav className="absolute top-0 left-0 w-full z-50 text-white .dm-sans">
+        <nav className="absolute top-0 left-0 w-full z-50 text-white dm-sans">
             <div className=" mx-auto  px-6   lg:px-20  py-4 flex justify-between items-center">
                 {/* Logo */}
                 <div className=" lg:text-[30px]  md:text-2xl text-xl font-bold">Trio</div>
 
                 {/* Desktop Menu */}
-                <ul className="hidden md:flex space-x-8 text-sm font-medium border-2 border-[#775694]   rounded-full py-4 px-6" >
+                <ul className="hidden md:flex space-x-8 text-sm font-medium border-2 border-[#FFFFFF1C]    bg-gradient-to-r from-[#FFFFFF1C] to-[#453d6b]    rounded-full py-4 px-6" >
                     <li><a href="#">Home</a></li>
                     <li><a href="#">Features</a></li>
                     <li><a href="#">Product</a></li>
@@ -20,10 +20,9 @@ const Navbar = () => {
 
                 {/* Desktop CTA Button */}
                 <button
-                    className="hidden md:block text-white px-4 py-2 rounded-full text-sm transition"
-                    style={{
-                        background: "linear-gradient(90deg, #FFFFFF1C, #CCCCCC16, #00000000)",
-                    }}
+                    className="hidden md:block text-white px-4 py-2 rounded-full text-[14px] transition border-2 border-[#FFFFFF1C] bg-gradient-to-t from-[#FFFFFF1C] to-[#000000] inter
+"
+                   
                 >
                     Download App
                 </button>
